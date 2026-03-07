@@ -1,28 +1,28 @@
 # Hi there 👋, I'm Md. Shamimul Islam Sunny
 
 ## 🚀 About Me
-I'm a passionate learner currently exploring the world of programming and blockchain technology. I enjoy building projects, improving my skills, and growing as a developer every day.
+I'm a passionate learner exploring **programming** and **blockchain technology**. I enjoy building projects, improving my skills, and growing as a developer every day.
 
 - 🌱 Currently learning: Python & Blockchain
 - 🎯 Goal: Become a professional Blockchain & Software Developer
-- 📫 Email: shamimulislamsunny@gmail.com
-- 🌐 Portfolio: https://sites.google.com/diu.edu.bd/shamimulislamsunny/home
-- 💼 LinkedIn: https://www.linkedin.com/in/shamimulislamsunny1294
-- 💻 GitHub: https://github.com/SunE1294
+- 📫 Email: [shamimulislamsunny@gmail.com](mailto:shamimulislamsunny@gmail.com)
+- 🌐 Portfolio: [shamimulislamsunny.dev](https://sites.google.com/diu.edu.bd/shamimulislamsunny/home)
+- 💼 LinkedIn: [Md. Shamimul Islam Sunny](https://www.linkedin.com/in/shamimulislamsunny1294)
+- 💻 GitHub: [SunE1294](https://github.com/SunE1294)
 
 ---
 
 ## 🛠️ Skills
-- Programming: Python (Learning), C, Java, JavaScript
-- Blockchain: Beginner
-- Web Development: HTML, CSS , php & laravel (basic), mySql
-- Tools: Git, GitHub, VS Code
-- Others: Problem Solving, Self Learning
+- **Programming:** Python (Learning), C, Java, JavaScript  
+- **Blockchain:** Beginner  
+- **Web Development:** HTML, CSS, PHP & Laravel (basic), MySQL  
+- **Tools:** Git, GitHub, VS Code  
+- **Others:** Problem Solving, Self Learning  
 
 ---
 
 ## 📊 GitHub Stats
-![Sunny's GitHub stats](https://github-readme-stats.vercel.app/api?username=SunE1294&show_icons=true&theme=tokyonight)
+![Sunny's GitHub stats](https://github-readme-stats.vercel.app/api?username=SunE1294&show_icons=true&theme=tokyonight&count_private=true)
 
 ---
 
@@ -37,15 +37,18 @@ I'm a passionate learner currently exploring the world of programming and blockc
 ---
 
 ## 🚀 Current Focus
-- Learning Python deeply
-- Learning Blockchain fundamentals
-- Building beginner projects
-- Improving problem-solving skills
+- Learning Python deeply  
+- Understanding Blockchain fundamentals  
+- Building beginner projects  
+- Improving problem-solving skills  
 
 ---
+
 ## 🌐 Connect with Me
-- GitHub: https://github.com/SunE1294
-- LinkedIn: https://www.linkedin.com/in/shamimulislamsunny1294
-- Portfolio: https://sites.google.com/diu.edu.bd/shamimulislamsunny/home
+- GitHub: [SunE1294](https://github.com/SunE1294)  
+- LinkedIn: [Md. Shamimul Islam Sunny](https://www.linkedin.com/in/shamimulislamsunny1294)  
+- Portfolio: [shamimulislamsunny.dev](https://sites.google.com/diu.edu.bd/shamimulislamsunny/home)
+
+---
 
 ⭐️ From [SunE1294](https://github.com/SunE1294)
