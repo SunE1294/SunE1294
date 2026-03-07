@@ -9,10 +9,10 @@
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" alt="Rocket" width="25" /> About Me
 I'm a final-year **Software Engineering** student at **DIU** with a deep passion for decentralization and problem-solving. Currently, I'm bridging the gap between traditional web development and the future of **Blockchain**.
 
-- 🔭 **Working on:** [BD-Vote](https://github.com/SunE1294/BD-Vote) (Decentralized E-Voting System) & [Ghurte Jai](https://github.com/SunE1294/Ghurte-Jai) (AI Travel Planner).
-- 🧠 **Learning:** Advanced Blockchain Architecture & Deep Learning (CNN/XAI).
-- ⚡ **Fun Fact:** I love photography and creating AI-generated visual content.
-- 🎯 **Goal:** Building software that solves real-world Bangladeshi problems.
+* 🔭 **Working on:** [BD-Vote](https://github.com/SunE1294/BD-Vote) (Decentralized E-Voting System) & [Ghurte Jai](https://github.com/SunE1294/Ghurte-Jai) (AI Travel Planner).
+* 🧠 **Learning:** Advanced Blockchain Architecture & Deep Learning (CNN/XAI).
+* ⚡ **Fun Fact:** I love photography and creating AI-generated visual content.
+* 🎯 **Goal:** Building software that solves real-world Bangladeshi problems.
 
 ---
 
@@ -30,7 +30,7 @@ I'm a final-year **Software Engineering** student at **DIU** with a deep passion
   <img src="https://img.shields.io/badge/blockchain-black?style=for-the-badge&logo=blockchaindotcom&logoColor=white" />
   <br>
   <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
   <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" />
 </p>
 
@@ -50,9 +50,9 @@ I'm a final-year **Software Engineering** student at **DIU** with a deep passion
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Man%20Raising%20Hand.png" alt="Contact" width="25" /> Let's Connect!
 <p align="left">
-<a href="https://www.linkedin.com/in/shamimulislamsunny1294" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Md. Shamimul Islam Sunny" height="30" width="40" /></a>
-<a href="mailto:shamimulislamsunny@gmail.com"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="Email" height="30" width="40" /></a>
-<a href="https://sites.google.com/diu.edu.bd/shamimulislamsunny/home" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/website.svg" alt="Portfolio" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/shamimulislamsunny1294" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:shamimulislamsunny@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://sites.google.com/diu.edu.bd/shamimulislamsunny/home" target="blank"><img align="center" src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 ---
