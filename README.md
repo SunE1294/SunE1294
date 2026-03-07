@@ -1,14 +1,18 @@
 # Hi there 👋, I'm Md. Shamimul Islam Sunny
 
-## 🚀 About Me
-I'm a passionate learner exploring **programming** and **blockchain technology**. I enjoy building projects, improving my skills, and growing as a developer every day.
+**Aspiring Blockchain & Software Developer | Python & Web Development Enthusiast**
 
-- 🌱 Currently learning: Python & Blockchain
-- 🎯 Goal: Become a professional Blockchain & Software Developer
-- 📫 Email: [shamimulislamsunny@gmail.com](mailto:shamimulislamsunny@gmail.com)
-- 🌐 Portfolio: [shamimulislamsunny.dev](https://sites.google.com/diu.edu.bd/shamimulislamsunny/home)
-- 💼 LinkedIn: [Md. Shamimul Islam Sunny](https://www.linkedin.com/in/shamimulislamsunny1294)
-- 💻 GitHub: [SunE1294](https://github.com/SunE1294)
+---
+
+## 🚀 About Me
+I’m a passionate learner exploring **programming** and **blockchain technology**. I enjoy building projects, improving my skills, and growing as a developer every day.  
+
+- 🌱 Currently learning: Python & Blockchain  
+- 🎯 Goal: Become a professional Blockchain & Software Developer  
+- 📫 Email: [shamimulislamsunny@gmail.com](mailto:shamimulislamsunny@gmail.com)  
+- 🌐 Portfolio: [shamimulislamsunny.dev](https://sites.google.com/diu.edu.bd/shamimulislamsunny/home)  
+- 💼 LinkedIn: [Md. Shamimul Islam Sunny](https://www.linkedin.com/in/shamimulislamsunny1294)  
+- 💻 GitHub: [SunE1294](https://github.com/SunE1294)  
 
 ---
 
@@ -26,7 +30,7 @@ I'm a passionate learner exploring **programming** and **blockchain technology**
 
 ---
 
-## 🔥 GitHub Streak Stats
+## 🔥 GitHub Streak
 ![GitHub Streak](https://streak-stats.demolab.com?user=SunE1294&theme=tokyonight)
 
 ---
@@ -47,7 +51,7 @@ I'm a passionate learner exploring **programming** and **blockchain technology**
 ## 🌐 Connect with Me
 - GitHub: [SunE1294](https://github.com/SunE1294)  
 - LinkedIn: [Md. Shamimul Islam Sunny](https://www.linkedin.com/in/shamimulislamsunny1294)  
-- Portfolio: [shamimulislamsunny.dev](https://sites.google.com/diu.edu.bd/shamimulislamsunny/home)
+- Portfolio: [shamimulislamsunny.dev](https://sites.google.com/diu.edu.bd/shamimulislamsunny/home)  
 
 ---
 
