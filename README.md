@@ -1,66 +1,58 @@
-# <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Handshakes/Handshake.png" alt="Handshake" width="35" /> Hey there! I'm Md. Shamimul Islam (Sunny)
+# Hi there 👋, I'm Md. Shamimul Islam Sunny
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Aspiring+Blockchain+Developer;Full+Stack+Software+Engineer;Python+Enthusiast;AI+%26+Deep+Learning+Learner" alt="Typing SVG" />
-</p>
+**Aspiring Blockchain & Software Developer | Python & Web Development Enthusiast**
 
 ---
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" alt="Rocket" width="25" /> About Me
-I'm a final-year **Software Engineering** student at **DIU** with a deep passion for decentralization and problem-solving. Currently, I'm bridging the gap between traditional web development and the future of **Blockchain**.
+## 🚀 About Me
+I’m a passionate learner exploring **programming** and **blockchain technology**. I enjoy building projects, improving my skills, and growing as a developer every day.  
 
-* 🔭 **Working on:** [BD-Vote](https://github.com/SunE1294/BD-Vote) (Decentralized E-Voting System) & [Ghurte Jai](https://github.com/SunE1294/Ghurte-Jai) (AI Travel Planner).
-* 🧠 **Learning:** Advanced Blockchain Architecture & Deep Learning (CNN/XAI).
-* ⚡ **Fun Fact:** I love photography and creating AI-generated visual content.
-* 🎯 **Goal:** Building software that solves real-world Bangladeshi problems.
-
----
-
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="25" /> Tech Stack & Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
-  <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/blockchain-black?style=for-the-badge&logo=blockchaindotcom&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" />
-</p>
+- 🌱 Currently learning: Python & Blockchain  
+- 🎯 Goal: Become a professional Blockchain & Software Developer  
+- 📫 Email: [shamimulislamsunny@gmail.com](mailto:shamimulislamsunny@gmail.com)  
+- 🌐 Portfolio: [shamimulislamsunny.dev](https://sites.google.com/diu.edu.bd/shamimulislamsunny/home)  
+- 💼 LinkedIn: [Md. Shamimul Islam Sunny](https://www.linkedin.com/in/shamimulislamsunny1294)  
+- 💻 GitHub: [SunE1294](https://github.com/SunE1294)  
 
 ---
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Symbols/Chart%20Increasing.png" alt="Chart" width="25" /> Git Insights
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SunE1294&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SunE1294&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=SunE1294&theme=tokyonight" />
-</p>
+## 🛠️ Skills
+- **Programming:** Python (Learning), C, Java, JavaScript  
+- **Blockchain:** Beginner  
+- **Web Development:** HTML, CSS, PHP & Laravel (basic), MySQL  
+- **Tools:** Git, GitHub, VS Code  
+- **Others:** Problem Solving, Self Learning  
 
 ---
 
-### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Man%20Raising%20Hand.png" alt="Contact" width="25" /> Let's Connect!
-<p align="left">
-<a href="https://www.linkedin.com/in/shamimulislamsunny1294" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:shamimulislamsunny@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://sites.google.com/diu.edu.bd/shamimulislamsunny/home" target="blank"><img align="center" src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
-</p>
+## 📊 GitHub Stats
+![Sunny's GitHub stats](https://github-readme-stats.vercel.app/api?username=SunE1294&show_icons=true&theme=tokyonight&count_private=true)
 
 ---
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
+## 🔥 GitHub Streak
+![GitHub Streak](https://streak-stats.demolab.com?user=SunE1294&theme=tokyonight)
 
-<p align="center"> 
-  Copyright © 2026 Sunny. Built with ❤️ and Code.
-</p>
+---
+
+## 📈 Most Used Languages
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SunE1294&layout=compact&theme=tokyonight)
+
+---
+
+## 🚀 Current Focus
+- Learning Python deeply  
+- Understanding Blockchain fundamentals  
+- Building beginner projects  
+- Improving problem-solving skills  
+
+---
+
+## 🌐 Connect with Me
+- GitHub: [SunE1294](https://github.com/SunE1294)  
+- LinkedIn: [Md. Shamimul Islam Sunny](https://www.linkedin.com/in/shamimulislamsunny1294)  
+- Portfolio: [shamimulislamsunny.dev](https://sites.google.com/diu.edu.bd/shamimulislamsunny/home)  
+
+---
+
+⭐️ From [SunE1294](https://github.com/SunE1294)
