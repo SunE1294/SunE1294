@@ -1,78 +1,58 @@
 # Hi there 👋, I'm Md. Shamimul Islam Sunny
 
-**AI / Machine Learning Engineer & Blockchain Developer | Full-Stack Software Enthusiast**
-
-<p align="left">
-  <img src="https://komarev.com" alt="SunE1294" />
-</p>
+**AI / Machine Learning Engineer | Blockchain Developer | Full-Stack Software Enthusiast**
 
 ---
 
 ## 🚀 About Me
-I’m a passionate learner and developer exploring **Artificial Intelligence, Deep Learning,** and **Blockchain Technology**. I enjoy architecting intelligent systems, fine-tuning neural networks, and building robust decentralized software solutions.
+I’m a passionate learner exploring **programming** and **blockchain technology**. I enjoy building projects, improving my skills, and growing as a developer every day.  
 
-- 🤖 **Currently learning:** Deep Learning (Computer Vision, CNNs) & Advanced Blockchain Ecosystems
-- 🎯 **Goal:** Become an industry-ready AI/ML Engineer and Smart Contract Architect
-- 📫 **Email:** [shamimulislamsunny@gmail.com](mailto:shamimulislamsunny@gmail.com)  
-- 🌐 **Portfolio:** [shamimulislamsunny.dev](https://google.com)  
-- 💼 **LinkedIn:** [Md. Shamimul Islam Sunny](https://linkedin.com)  
-- 💻 **GitHub:** [SunE1294](https://github.com)  
-
----
-
-## 🛠️ Tech Stack & Skills
-
-### 🧠 Artificial Intelligence & Machine Learning
-<img src="https://shields.io" /> <img src="https://shields.io" /> <img src="https://shields.io" /> <img src="https://shields.io" /> <img src="https://shields.io" /> <img src="https://shields.io" />
-
-- **Domains:** Deep Learning, Convolutional Neural Networks (CNN), Transfer Learning (EfficientNetB0), Image Classification, Computer Vision, Data Augmentation.
-
-### 🌐 Software & Web Development
-<img src="https://shields.io" /> <img src="https://shields.io" /> <img src="https://shields.io" /> <img src="https://shields.io" /> <img src="https://shields.io" /> <img src="https://shields.io" /> <img src="https://shields.io" /> <img src="https://shields.io" />
-
-### 🔗 Blockchain & Tools
-<img src="https://shields.io" /> <img src="https://shields.io" /> <img src="https://shields.io" /> <img src="https://shields.io" />
-
-- **Soft Skills:** Data-driven Problem Solving, Rapid Self-Learning, System Architecture Analysis.
+- 🌱 Currently learning: Python & Blockchain  
+- 🎯 Goal: Become a professional Blockchain & Software Developer  
+- 📫 Email: [shamimulislamsunny@gmail.com](mailto:shamimulislamsunny@gmail.com)  
+- 🌐 Portfolio: [shamimulislamsunny.dev](https://sites.google.com/diu.edu.bd/shamimulislamsunny/home)  
+- 💼 LinkedIn: [Md. Shamimul Islam Sunny](https://www.linkedin.com/in/shamimulislamsunny1294)  
+- 💻 GitHub: [SunE1294](https://github.com/SunE1294)  
 
 ---
 
-## 🚀 Current Focus & Engineering Track
-- 🔬 **Plant Pathology Automation:** Developing Production-Ready multi-class Tomato Disease Detection systems using `EfficientNetB0` and advanced training callbacks.
-- 🔢 **Computer Vision Pipelines:** Implementing custom Convolutional Neural Networks (CNNs) for core tasks like MNIST Digit Recognition.
-- ⚡ **Optimization:** Deepening knowledge in transfer learning, dynamic learning rate scheduling, and hyperparameter fine-tuning.
-- ⛓️ **Decentralization:** Mapping ML data pipelines with fundamental Blockchain architectures for smart automation.
+## 🛠️ Skills
+- **Programming:** Python (Learning), C, Java, JavaScript  
+- **Blockchain:** Beginner  
+- **Web Development:** HTML, CSS, PHP & Laravel (basic), MySQL  
+- **Tools:** Git, GitHub, VS Code  
+- **Others:** Problem Solving, Self Learning  
 
 ---
 
-## 📈 Contributions & Activity Graph
-This section automatically tracks and visualizes daily coding commits, push metrics, and open-source activities over time:
-
-<p align="center">
-  <img src="https://vercel.app" width="100%" alt="Sunny's Contribution Graph" />
-</p>
+## 📊 GitHub Stats
+![Sunny's GitHub stats](https://github-readme-stats.vercel.app/api?username=SunE1294&show_icons=true&theme=tokyonight&count_private=true)
 
 ---
 
-## 📊 Analytics & Performance
+## 🔥 GitHub Streak
+![GitHub Streak](https://streak-stats.demolab.com?user=SunE1294&theme=tokyonight)
 
-<p align="center">
-  <img src="https://vercel.app" width="48%" alt="Sunny's GitHub stats" />
-  <img src="https://vercel.app" width="48%" alt="Top Langs" />
-</p>
+---
 
-<p align="center">
-  <img src="https://demolab.com" width="98%" alt="GitHub Streak" />
-</p>
+## 📈 Most Used Languages
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SunE1294&layout=compact&theme=tokyonight)
+
+---
+
+## 🚀 Current Focus
+- Learning Python deeply  
+- Understanding Blockchain fundamentals  
+- Building beginner projects  
+- Improving problem-solving skills  
 
 ---
 
 ## 🌐 Connect with Me
-- **GitHub:** [SunE1294](https://github.com)  
-- **LinkedIn:** [Md. Shamimul Islam Sunny](https://linkedin.com)  
-- **Portfolio:** [shamimulislamsunny.dev](https://google.com)  
+- GitHub: [SunE1294](https://github.com/SunE1294)  
+- LinkedIn: [Md. Shamimul Islam Sunny](https://www.linkedin.com/in/shamimulislamsunny1294)  
+- Portfolio: [shamimulislamsunny.dev](https://sites.google.com/diu.edu.bd/shamimulislamsunny/home)  
 
 ---
-<p align="right"><i>"In data we trust, through gradients we learn."</i></p>
 
-⭐️ From [SunE1294](https://github.com)
+⭐️ From [SunE1294](https://github.com/SunE1294)
