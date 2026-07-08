@@ -1,58 +1,57 @@
 # Hi there 👋, I'm Md. Shamimul Islam Sunny
+### Aspiring ML/Deep Learning Engineer & Blockchain Developer | Python & Web Enthusiast
 
-**Aspiring Blockchain & Software Developer | Python & Web Development Enthusiast**
+<p align="left">
+  <img src="https://komarev.com" alt="SunE1294" />
+</p>
 
----
+🚀 **About Me**
+I’m a passionate learner and developer exploring programming, artificial intelligence, and blockchain technology. I enjoy building intelligent applications, optimizing neural networks, and growing my technical skills every day.
 
-## 🚀 About Me
-I’m a passionate learner exploring **programming** and **blockchain technology**. I enjoy building projects, improving my skills, and growing as a developer every day.  
-
-- 🌱 Currently learning: Python & Blockchain  
-- 🎯 Goal: Become a professional Blockchain & Software Developer  
-- 📫 Email: [shamimulislamsunny@gmail.com](mailto:shamimulislamsunny@gmail.com)  
-- 🌐 Portfolio: [shamimulislamsunny.dev](https://sites.google.com/diu.edu.bd/shamimulislamsunny/home)  
-- 💼 LinkedIn: [Md. Shamimul Islam Sunny](https://www.linkedin.com/in/shamimulislamsunny1294)  
-- 💻 GitHub: [SunE1294](https://github.com/SunE1294)  
-
----
-
-## 🛠️ Skills
-- **Programming:** Python (Learning), C, Java, JavaScript  
-- **Blockchain:** Beginner  
-- **Web Development:** HTML, CSS, PHP & Laravel (basic), MySQL  
-- **Tools:** Git, GitHub, VS Code  
-- **Others:** Problem Solving, Self Learning  
+🌱 **Currently learning:** Deep Learning (Computer Vision) & Blockchain Fundamentals
+🎯 **Goal:** Become a professional Software Developer specializing in ML Integration & Blockchain
+📫 **Email:** shamimulislamsunny@gmail.com
+🌐 **Portfolio:** [shamimulislamsunny.dev](https://shamimulislamsunny.dev)
+💼 **LinkedIn:** [Md. Shamimul Islam Sunny](https://linkedin.com) *(এখানে আপনার সঠিক লিঙ্কটি দিন)*
+💻 **GitHub:** [SunE1294](https://github.com)
 
 ---
 
-## 📊 GitHub Stats
-![Sunny's GitHub stats](https://github-readme-stats.vercel.app/api?username=SunE1294&show_icons=true&theme=tokyonight&count_private=true)
+### 🛠️ Skills & Technologies
+
+*   **🤖 AI / Machine Learning:** Deep Learning, Convolutional Neural Networks (CNN), Transfer Learning (EfficientNetB0), Image Classification, Computer Vision, Data Augmentation.
+*   **🧠 ML Frameworks & Tools:** TensorFlow, Keras, Scikit-Learn, NumPy, Matplotlib, Seaborn, Jupyter Notebook.
+*   **💻 Programming:** Python, C, Java, JavaScript.
+*   **🔗 Blockchain:** Smart Contracts, Blockchain Architecture (Beginner).
+*   **🌐 Web Development:** HTML, CSS, PHP, Laravel (Basic), MySQL.
+*   **⚙️ Tools & Platforms:** Git, GitHub, VS Code, Kaggle Environment.
 
 ---
 
-## 🔥 GitHub Streak
-![GitHub Streak](https://streak-stats.demolab.com?user=SunE1294&theme=tokyonight)
+### 🚀 Current Focus & Projects
+*   **Plant Pathology Automation:** Developing a complete production-ready TensorFlow/Keras pipeline for Multi-Class Tomato Disease Detection using EfficientNetB0.
+*   **Computer Vision Baselines:** Enhancing model architectures for tasks like MNIST Handwritten Digit Recognition using custom CNNs.
+*   **Core Concepts:** Deepening knowledge in model fine-tuning, hyperparameters optimization, and advanced training callbacks.
 
 ---
 
-## 📈 Most Used Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SunE1294&layout=compact&theme=tokyonight)
+### 📊 GitHub Stats & Performance
+
+<p align="center">
+  <img src="https://vercel.app" alt="Sunny's GitHub Stats" width="48%" />
+  <img src="https://vercel.app" alt="Top Languages" width="48%" />
+</p>
+
+<p align="center">
+  <img src="https://herokuapp.com" alt="GitHub Streak" width="98%" />
+</p>
 
 ---
 
-## 🚀 Current Focus
-- Learning Python deeply  
-- Understanding Blockchain fundamentals  
-- Building beginner projects  
-- Improving problem-solving skills  
+### 🌐 Connect with Me
+*   **GitHub:** [SunE1294](https://github.com)
+*   **Kaggle:** [shamimulislamsunny](https://kaggle.com)
+*   **LinkedIn:** [Md. Shamimul Islam Sunny](https://linkedin.com)
+*   **Portfolio:** [shamimulislamsunny.dev](https://shamimulislamsunny.dev)
 
----
-
-## 🌐 Connect with Me
-- GitHub: [SunE1294](https://github.com/SunE1294)  
-- LinkedIn: [Md. Shamimul Islam Sunny](https://www.linkedin.com/in/shamimulislamsunny1294)  
-- Portfolio: [shamimulislamsunny.dev](https://sites.google.com/diu.edu.bd/shamimulislamsunny/home)  
-
----
-
-⭐️ From [SunE1294](https://github.com/SunE1294)
+<p align="right"><i>"In data we trust, through gradients we learn."</i></p>
