@@ -46,7 +46,7 @@ I’m a passionate learner and developer exploring **Artificial Intelligence, De
 ---
 
 ## 📈 Contributions & Activity Graph
-This section automatically tracks and visualizes daily coding commits, push metrics, and open-source activities over time:
+
 
 <p align="center">
   <img src="https://vercel.app" width="100%" alt="Sunny's Contribution Graph" />
